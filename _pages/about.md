@@ -70,12 +70,11 @@ Research Outputs (#indicate Corresponding author)
 **First author/Corresponding author: (IEEE TKDE-3，IEEE TNNLS-3，IEEE TCYB-2，IEEE TCBB-4, IEEE TCSVT-1, IEEE TBME-1, IEEE JBHI-1, NAR-1, NN-1, PR-1, ASOC-2, Information Science-1, Neurocomputing-1, KBS-1, CAIS-1, Bioinformatics-1, AAAI-2，IJCAI-1，ACMMM-1，COLING-1, ICME-2, ICONIP-1, IEEE SMC-1)**
 
 Manuscript:
------- 
-- **[IEEE TETCI]** **Cheng Liu**, Rui Li, Hangjun Che, Man-Fai Leung, Si Wu, Zhiwen Yu and Hau-San Wong: Bridging Kernelized Representation and Wasserstein Graph Metric for Multi-View Clustering. *IEEE Transactions on Emerging Topics in Computational Intelligence* [JCR Q1] **(Revision)**
 
-  
 Representative Works (Journal):
 ------
+
+**[IEEE TETCI]** **Cheng Liu**, Rui Li, Hangjun Che, Man-Fai Leung, Si Wu, Zhiwen Yu and Hau-San Wong: Bridging Kernelized Representation and Wasserstein Graph Metric for Multi-View Clustering. *IEEE Transactions on Emerging Topics in Computational Intelligence* (2026) [JCR Q1]
 
 - **[NAR]** Wenjun Shen,  Yunfei Hu, Yuanfan Lei, Hau-San Wong, **Cheng Liu#**, Si Wu#, Xin Maizie Zhou#: CSsingle: A Unified Tool for Robust Decomposition of Bulk and Spatial Transcriptomic Data Across Diverse Single-Cell References.  *Nucleic Acids Research* (2026).  [5 Year Impact Factor: 16.8] **(Co-Corresponding author)**
 
