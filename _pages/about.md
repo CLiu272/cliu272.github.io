@@ -197,7 +197,9 @@ Representative Works (Conference):
 ------
 
 
-- **[AAAI]**  **Cheng Liu**, Hangjun Che, Hang Gao, Rui Li, Cheng Wang, Si Wu, Hau-San Wong: Support-Aware Granular-Ball Dictionary Graphs for Scalable Multi-View Clustering AAAI 2027  [CCF A] 
+- **[AAAI]**  **Cheng Liu**, Hangjun Che, Hang Gao, Rui Li, Cheng Wang, Si Wu, Hau-San Wong: Support-Aware Granular-Ball Dictionary Graphs for Scalable Multi-View Clustering AAAI 2027  [CCF A]
+
+- **[ACMMM]** Weiyu Li, Hangjun Che, Deqiang Ouyang, You Zhao, **Cheng Liu**, Junjian Huang, Xing He, Man-Fai Leung: Self-representation Tensor Tri-Factorization with View Consistency for Multi-view Clustering ACMMM 2026  [CCF A] **Outstanding Paper Award**.
 
 - **[AAAI]** Liang Peng, Haopeng Liu, Yixuan Ye, **Cheng Liu#**, Wenjun Shen, Si Wu, Hau-San Wong: Refinement Contrastive Learning of Cell–Gene Associations for Unsupervised Cell Type Identification. AAAI 2026  [CCF A] **(Corresponding author)**
 
