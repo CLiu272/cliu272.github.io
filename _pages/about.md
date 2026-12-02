@@ -196,6 +196,9 @@ Representative Works (Journal):
 Representative Works (Conference):
 ------
 
+
+- **[AAAI]**  **Cheng Liu**, Hangjun Che, Hang Gao, Rui Li, Cheng Wang, Si Wu, Hau-San Wong Support-Aware Granular-Ball Dictionary Graphs for Scalable Multi-View Clustering AAAI 2027  [CCF A] 
+
 - **[AAAI]** Liang Peng, Haopeng Liu, Yixuan Ye, **Cheng Liu#**, Wenjun Shen, Si Wu, Hau-San Wong: Refinement Contrastive Learning of Cell–Gene Associations for Unsupervised Cell Type Identification. AAAI 2026  [CCF A] **(Corresponding author)**
 
 - **[IEEE ICME]** Yixuan Ye, Yang Zhang, Liang Peng, **Cheng Liu#**, Si Wu, Hau-San Wong: Cross-View Neighborhood Contrastive Multi-View Clustering with View Mixup Feature Learning. IEEE ICME 2025  [CCF B] **(Corresponding author)**
