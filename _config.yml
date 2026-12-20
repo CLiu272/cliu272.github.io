@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Dr. Cheng Liu"
 title_separator          : "-"
 name                     : &name "Cheng Liu"
-description              : &Welcome to my personal homepage"
+description              : "Welcome to my personal homepage"
 url                      : https://cliu272.github.io 
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "cliu272.github.io"
@@ -21,7 +21,8 @@ repository               : "cliu272.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "boyuan3.jpg"
+  avatar           : "github-avatar.png"
+  avatar_alt       : "GitHub Octocat"
   name             : "Cheng Liu"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D of Computer Science"

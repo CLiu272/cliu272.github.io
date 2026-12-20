@@ -2,6 +2,7 @@
 permalink: /
 title: "Cheng LIU"
 author_profile: true
+academic_home: true
 redirect_from: 
   - /about/
   - /about.html
@@ -10,18 +11,17 @@ redirect_from:
 Dr. Cheng Liu (IEEE Senior Member) is currently a tenured faculty member (特聘研究员) in the College of Computer Science and Technology at Huaqiao University.
 He received the Ph.D. degree from City University of Hong Kong under the supervision of Prof. Raymond  Hau-San Wong in July 2018. He has an extensive publication record in esteemed refereed journals and conference proceedings, including IEEE TKDE, TNNLS, TCYB, TBME, TCBB, PR, AAAI, IJCAI, ACMMM, ICME etc. His research endeavors have received support from multiple government research funding agencies, notably National Natural Science Foundation of China, Natural Science Foundation of Guangdong Province.  
 
+<h2 id="research-interests"><span aria-hidden="true">🔬</span> Research Interests</h2>
+
+- **Machine Learning:** Multi-view clustering, Multi-task learning.
+
+- **Bioinformatics:** Multi-omic cancer subtyping, Single cell clustering, Survival analysis modeling.
+
 Work Experiences
 ----
 - 讲师,  Department of Computer Science, Shantou University, 2018 - 2025.
 
-- 研究员,  College of Computer Science and Technology, Huaqiao University, 2025 - now. 
-
-    
-Research Areas
-----
-- Machine Learning: Multi-view clustering, Multi-task learning.
-
-- Bioinformatics: Multi-omic cancer subtyping, Single cell clustering, Survival analysis modeling.
+- 研究员,  College of Computer Science and Technology, Huaqiao University, 2025 - now.
 
 Services
 ----

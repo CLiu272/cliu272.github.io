@@ -1,0 +1,243 @@
+/* Academic homepage: quiet typography and generous, readable spacing. */
+.academic-home {
+  background: #fff;
+  color: #4b4f52;
+}
+
+.academic-home #main {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 52px;
+  max-width: 1320px;
+  margin: 42px auto 0;
+  padding: 0 32px;
+}
+
+.academic-home #main::after {
+  display: none;
+}
+
+.academic-home .sidebar {
+  position: sticky;
+  top: 32px;
+  align-self: start;
+  float: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  transform: none;
+}
+
+.academic-home .author__avatar {
+  display: block;
+  width: 148px;
+}
+
+.academic-home .author__avatar img {
+  display: block;
+  width: 148px;
+  height: 148px;
+  max-width: 100%;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+
+.academic-home .author__content {
+  display: block;
+  padding: 0;
+}
+
+.academic-home .author__name {
+  margin: 18px 0 8px;
+  color: #383d40;
+  font-size: 22px;
+}
+
+.academic-home .author__bio {
+  line-height: 1.65;
+}
+
+.academic-home .page {
+  float: none;
+  width: auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.academic-home .page__title,
+.academic-home .page__content {
+  font-family: Georgia, "Times New Roman", "Songti SC", SimSun, serif;
+}
+
+.academic-home .page__title {
+  margin-bottom: 22px;
+  color: #43484b;
+  font-size: 42px;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.academic-home .page__content {
+  color: #4b4f52;
+  font-size: 19px;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+.academic-home .page__content h2 {
+  margin: 48px 0 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e6e8ea;
+  color: #484d50;
+  font-family: Georgia, "Times New Roman", "Songti SC", SimSun, serif;
+  font-size: 31px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.academic-home #research-interests span {
+  display: inline-block;
+  margin-right: 8px;
+  font-size: 0.86em;
+}
+
+.academic-home .page__content p {
+  margin-bottom: 1.15em;
+}
+
+.academic-home .page__content ul {
+  padding-left: 1.45em;
+}
+
+.academic-home .page__content li {
+  margin-bottom: 0.85em;
+  padding-left: 0.12em;
+}
+
+.academic-home .page__content li p {
+  margin-bottom: 0;
+}
+
+.academic-home #research-interests + ul {
+  margin: 0 0 12px;
+  font-size: 21px;
+  line-height: 1.75;
+}
+
+.academic-home #research-interests + ul li {
+  margin-bottom: 18px;
+}
+
+.academic-home .page__content strong {
+  color: #41474b;
+  font-weight: 700;
+}
+
+.academic-home .page__content a {
+  color: #315f80;
+  text-decoration-color: #c8d4dd;
+  text-underline-offset: 3px;
+}
+
+.academic-home .page__content a:hover {
+  color: #173e5a;
+}
+
+.academic-home a:focus-visible,
+.academic-home button:focus-visible {
+  outline: 2px solid #315f80;
+  outline-offset: 4px;
+}
+
+@media (max-width: 1023px) {
+  .academic-home #main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    margin-top: 28px;
+    padding: 0 24px;
+  }
+
+  .academic-home .sidebar {
+    position: static;
+  }
+
+  .academic-home .sidebar > div {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 0 22px;
+    align-items: center;
+  }
+
+  .academic-home .author__avatar,
+  .academic-home .author__avatar img {
+    width: 88px;
+    height: 88px;
+  }
+
+  .academic-home .author__name {
+    margin-top: 0;
+  }
+
+  .academic-home .author__bio {
+    margin-bottom: 0;
+  }
+
+  .academic-home .author__urls-wrapper {
+    grid-column: 1 / -1;
+    margin-top: 16px;
+  }
+
+  .academic-home .author__urls-wrapper .btn {
+    display: none;
+  }
+
+  .academic-home .author__urls {
+    display: flex !important;
+    position: static;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .academic-home .author__urls::before,
+  .academic-home .author__urls::after {
+    display: none;
+  }
+
+  .academic-home .author__urls li {
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .academic-home #main {
+    padding: 0 20px;
+  }
+
+  .academic-home .page__title {
+    font-size: 34px;
+  }
+
+  .academic-home .page__content {
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  .academic-home .page__content h2 {
+    margin-top: 36px;
+    font-size: 27px;
+  }
+
+  .academic-home #research-interests + ul {
+    font-size: 18px;
+  }
+}
